@@ -26,20 +26,21 @@ if (isset($_SESSION["a"])) {
         <div class="col-10">
             <h2 class="text-center">User Management</h2>
 
-<div class="row d-flex justify-content-end mt-4">
-    <div>
-        <div class="alert alert-danger d-none" id="">
+            <div class="row d-flex justify-content-end mt-4">
+                <div class="d-none" id="msgDiv" onclick="reload();">
+                    <div class="alert alert-warning alert-dismissible fade show" id="msg" role="alert">
+                         <span id="msgText"></span>
+                         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                    </div>
+                </div>
+                <div class="col-2">
+                    <input type="text" class="form-control" placeholder="User Id" id="uid">
+                </div>
+                <button class="btn btn-outline-light col-2" onclick="updateUserStatus();">change Status</button>
+            </div>
 
-        </div>
-    </div>
-    <div class="col-2">
-        <input type="text" class="form-control" placeholder="User Id" id="uid">
-    </div>
-    <button class="btn btn-outline-light col-2" onclick="updateUserStatus();">change Status</button>  
-</div>
 
-
-            <div class="mt-3"> 
+            <div class="mt-3">
                 <table class="table table-hover">
                     <thead>
                         <tr>
@@ -52,11 +53,11 @@ if (isset($_SESSION["a"])) {
                         </tr>
                     </thead>
                     <tbody id="tb">
-                                 <!-- Table Row -->
+                        <!-- Table Row -->
 
 
 
-                                 <!-- Table Row -->
+                        <!-- Table Row -->
                     </tbody>
                 </table>
             </div>
