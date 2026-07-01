@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
     <div class="container">
-        <a class="navbar-brand h1 mt-2" href="#">
+        <a class="navbar-brand h1 mt-2" href="#" href="adminDashboard.php">
             <img class="me-3" src="Resources/img/icon.png" height="40">
 
             Online Store Admin Dashboard</a>
@@ -11,10 +11,10 @@
             <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-5">
 
                 <li class="nav-item me-5">
-                    <a class="nav-link active" aria-current="page" href="#">User Management</a>
+                    <a class="nav-link active" aria-current="page" href="adminDashboard.php">User Management</a>
                 </li>
                 <li class="nav-item me-5">
-                    <a class="nav-link active" aria-current="page" href="#">Product Management</a>
+                    <a class="nav-link active" aria-current="page" href="adminProduct.php">Product Management</a>
                 </li>
                 <li class="nav-item me-5">
                     <a class="nav-link active" aria-current="page" href="#">Stock Management</a>

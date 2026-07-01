@@ -29,8 +29,8 @@ if (isset($_SESSION["a"])) {
             <div class="row d-flex justify-content-end mt-4">
                 <div class="d-none" id="msgDiv" onclick="reload();">
                     <div class="alert alert-warning alert-dismissible fade show" id="msg" role="alert">
-                         <span id="msgText"></span>
-                         <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                        <span id="msgText"></span>
+                        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
                     </div>
                 </div>
                 <div class="col-2">
@@ -38,7 +38,6 @@ if (isset($_SESSION["a"])) {
                 </div>
                 <button class="btn btn-outline-light col-2" onclick="updateUserStatus();">change Status</button>
             </div>
-
 
             <div class="mt-3">
                 <table class="table table-hover">
